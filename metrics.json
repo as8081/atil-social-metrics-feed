@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "versionId": "ig-2026-12-02-20261204T000450Z",
+  "versionId": "ig-2026-12-03-20261205T015226Z",
   "status": "published",
   "account": "@atil_singh",
   "profileUrl": "https://www.instagram.com/atil_singh/",
   "source": "Meta Instagram account Insights API (UTC)",
   "period": {
     "label": "30 days · UTC",
-    "start": "2026-11-03",
-    "end": "2026-12-02"
+    "start": "2026-11-04",
+    "end": "2026-12-03"
   },
   "metrics": [
     {
       "id": "content_views",
-      "value": 501613,
-      "display": "501.6K",
+      "value": 498364,
+      "display": "498.4K",
       "label": "Content views",
       "unit": "count",
       "precision": "rounded",
@@ -26,7 +26,7 @@
     },
     {
       "id": "accounts_reached",
-      "value": 105001,
+      "value": 105029,
       "display": "105.0K",
       "label": "Accounts reached",
       "unit": "count",
@@ -39,6 +39,6 @@
     }
   ],
   "supportingNote": "Historical Instagram activity; compact display values are rounded from API counts.",
-  "publishedAt": "2026-12-04T00:04:50+00:00",
-  "previousVersionId": "ig-2026-12-01-20261203T020011Z"
+  "publishedAt": "2026-12-05T01:52:26+00:00",
+  "previousVersionId": "ig-2026-12-02-20261204T000450Z"
 }
